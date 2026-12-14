@@ -562,8 +562,8 @@ Press Ctrl+C to stop</code></pre>
 					</section>
 					<section>
 						<h1>🚧</h1>
-						<h2>Exercice pratique nº5</h2>
-						<ul>
+						<h3>Exercice pratique nº5</h3>
+						<ul style="font-size:80%;">
 							<li>
 								Choisir un <mark>SSG</mark>
 							</li>
@@ -641,7 +641,7 @@ on:
 
 jobs:
   deploy:
-	runs-on: ubuntu-22.04
+	runs-on: ubuntu-latest
 	concurrency:
 	  group: ${{ github.workflow }}-${{ github.ref }}
 	steps:
@@ -660,7 +660,7 @@ jobs:
   - name: Setup Hugo
 	uses: peaceiris/actions-hugo@v3
 	with:
-	  hugo-version: '0.119.0'
+	  hugo-version: latest
 	  # extended: true
 
   - name: Build
